@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "vim": {
     "toggle_relative_line_numbers": true
   },
@@ -20,8 +21,7 @@
   },
   "ui_font_weight": 400.0,
   "buffer_line_height": "standard",
-  "buffer_font_weight": 550.0,
-  "buffer_font_family": "FiraCode Nerd Font Mono",
+  "buffer_font_weight": 700.0,
   "terminal": {
     "font_family": "FiraCode Nerd Font Mono"
   },
@@ -39,8 +39,8 @@
   },
   "base_keymap": "VSCode",
   "icon_theme": "Zed (Default)",
-  "ui_font_size": 17.0,
-  "buffer_font_size": 14.0,
+  "ui_font_size": 18.0,
+  "buffer_font_size": 16.0,
   "theme": {
     "mode": "dark",
     "light": "One Light",
